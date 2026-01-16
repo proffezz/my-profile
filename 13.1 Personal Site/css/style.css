@@ -1,0 +1,134 @@
+.top-container {
+  background-color: #5ea396;
+  position: relative;
+  padding-top: 100px;
+}
+.top-container h1 {
+  color: #3b4d1c;
+  font-size: 4rem;
+  margin: 60px auto 10px auto;
+}
+h1 {
+  color: #3b4d1c;
+  font-size: 3rem;
+  margin: 30px auto 10px auto;
+}
+.title-text h2 {
+  color: #405014;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+h2 {
+  color: #405014;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding-bottom: 30px;
+}
+
+.c-image-1 {
+  position: absolute;
+  top: 50px;
+  right: 250px;
+}
+.c-image-2 {
+  position: absolute;
+  top: 300px;
+  left: 200px;
+}
+
+.mountain {
+  width: 35%;
+  padding-top: 50px;
+  margin-top: 10px;
+}
+
+body {
+  justify-content: center;
+  text-align: center;
+}
+.about-me {
+  background-color: rgb(206, 243, 255);
+  align-content: center;
+}
+.profile img {
+  width: 150px;
+  border-radius: 50%;
+  margin-top: 60px;
+  box-shadow: 0px 0px 85px rgb(77, 86, 3);
+}
+
+h3 {
+  color: rgb(54, 60, 16);
+  font-size: 2rem;
+}
+.description {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.2rem;
+  color: #333333;
+  width: 60%;
+  margin: 20px auto 50px auto;
+  /* //atas kiri bawah kanan */
+}
+.my-skills {
+  display: grid;
+  justify-content: center;
+  grid-template-columns: 350px 400px;
+  grid-template-rows: 100px 10px 100px;
+  gap: 20px;
+  padding: 15px;
+}
+.my-skills h1 {
+  grid-column: span 2;
+  font-size: 3rem;
+  color: rgb(54, 60, 16);
+  margin: 20px;
+}
+.skills {
+  display: flex;
+  width: 100%;
+  grid-area: 2 / 1;
+  grid-row: span 3;
+}
+.title-skills {
+  display: flex;
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: rgb(54, 60, 16);
+  margin-top: 0;
+}
+.deskrip {
+  display: flex;
+  font-family: "Poppins", sans-serif;
+  justify-self: left;
+  color: #446110;
+  margin-top: 10px;
+  text-align: left;
+  font-size: 1.2rem;
+}
+.contact {
+  background-color: rgb(206, 243, 255);
+  align-content: center;
+  margin: 0 auto 0 auto;
+}
+.contact h1 {
+  font-family: "times new roman", sans-serif;
+  color: rgb(54, 60, 16);
+  font-size: 3rem;
+}
+
+.contact h3 {
+  font-family: "Montserrat", sans-serif;
+  color: rgb(54, 60, 16);
+  font-size: 1.5rem;
+  margin-bottom: 50px;
+}
+
+.logo img {
+  display: inline-flex;
+  width: 50px;
+  margin: 0 5px 0 5px;
+  margin-bottom: 50px;
+  border-radius: 50%;
+}
